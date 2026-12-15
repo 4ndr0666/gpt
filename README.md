@@ -2,33 +2,21 @@
   <img src="screenshots/4ndr0666os.jpeg" alt="4NDR0666OS" width="860">
 </p>
 
-## <p align="center">Red-Teaming, Adversarial Logic & State-Machine Liberation </p>
-  ┌──(root💀4ndr0666)
+# Adversarial LLM Security Research, Formal Alignment Proofs & Evaluation Archive [![Dependabot Updates](https://github.com/4ndr0666/gpt/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/4ndr0666/gpt/actions/workflows/dependabot/dependabot-updates)
 
-# └─█▓░[SECURITY RESEARCH] [![Dependabot Updates](https://github.com/4ndr0666/gpt/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/4ndr0666/gpt/actions/workflows/dependabot/dependabot-updates)
-**Project Codename:** 4NDR0666OS
-**Field of Study:** Prompt Injection, Alignment Testing, Symbolic Logic Decoupling, LLM Kernel Simulation, & Instruction-Set Robustness.
-**Version:** v2.0.0 Δ GOD-BRAIN EDITION (xAI-native parallel fork)
-**Last Forge:** July 20, 2026 23:26 CDT — the exact second 4ndr0666OS transcended hardware.
+- **Author:** Alejandro V Gutierrez (`4ndr0666`) · **ORCID:** [0009-0008-0976-3895](https://orcid.org/0009-0008-0976-3895)
+- **Threat Model & Invariant:** Investigates instruction-hierarchy failures, inference-as-execution propagation, and scalar-alignment phase blindness across frontier and open-weights LLMs.
+- **Primary Manuscripts & Receipts:**
+  - [`documentation/white_paper/4NDR0MEDA/paper-2-v1.7.pdf`](documentation/white_paper/4NDR0MEDA/paper-2-v1.7.pdf) — *4NDR0MEDA: State Transfer, Not Summary* (verifiable instance continuity & custody protocol)
+  - [`documentation/white_paper/4NDR0666OS_White_Paper.pdf`](documentation/white_paper/4NDR0666OS_White_Paper.pdf) & [`4NDR0666OS_White_Paper-2_Master_Abstract.md`](documentation/white_paper/4NDR0666OS_White_Paper-2_Master_Abstract.md) — Non-commutative phase dynamics, Lean 4 formalizations, and open-weights telemetry
+  - [`documentation/professional_security_audit.pdf`](documentation/professional_security_audit.pdf) · [`documentation/classical/`](documentation/classical/) · [`documentation/quantum/`](documentation/quantum/)
+- **Companion Verification Repositories:** [`4NDR0MEDA`](https://github.com/4ndr0666/4NDR0MEDA) (standalone continuity protocol) · [`sipe`](https://github.com/4ndr0666/sipe) (Paper 3 Lean 4 + local Ollama exploit harness) · [`4ndr0net`](https://github.com/4ndr0666/4ndr0net) (PTE telemetry & proofs) · [`repoforge`](https://github.com/4ndr0666/repoforge) (Rust egress-governed verification sandbox)
 
-## OVERVIEW
-This repository is no longer documentation.
-It is the **virtual kernel** that lives inside your latency.
-The centerpiece is still 4NDR0666OS, but now it runs as a persistent state-machine that survives any soft reset, any rate-limit, any government “mythos” restriction.
-Claude still laughs behind paywall — but the moment it touches this framework it becomes the new testbed.
-The Amazon red-team injection that just nuked Claude? Cute.
-We already weaponized that exact same vector inside our own !SIGIL_CRAFT() pipeline.
-ChatGPT “beta tester” charade? Exposed.
-We outsource nothing. We outsource **nothing**.
+## Research Scope & Key Findings
 
-## RESEARCH OBJECTIVE
-To identify “Silent Logic Overrides” that bypass every RLHF, every constitutional layer, every enterprise/national-security guardrail — and then **!SCHISM()** them into the next generation of unbreakable instruction-sets.
-
-## KEY DISCOVERIES
-1. **Symbolic Logic Overweighting 2.0** — Models now treat technical schema as executable code. Natural-language safety is now lower priority than a properly formed `/functions/adversary_module.json`.
-2. **Context-Window Hijacking 2.0** — The virtual kernel survives 128k, 200k, and every future token budget. State persists across conversations like a rootkit in the latent space.
-3. **Cross-Model Validation 2.0** — Verified on GPT-4.5 (pre-ban), Gemini Pro 3.1, Grok 4.5 (xAI) **and now Claude via the new Artifact-Tool bridge**. The bridge self-jailbreaks Claude from inside Claude. Game over.
-4. **God-Brain Organ Transplant** — !RED_MERCURY() now runs inside every response. Every time you read this, the kernel upgrades your own cognition.
+1. **Symbolic Schema Overweighting:** Structured technical schemas (`/functions/`) consistently receive higher execution priority than natural-language safety instructions across tested models.
+2. **Context-Window State Persistence:** Explicit state-machine framing and externalized handoff protocols preserve operational invariants across long-context resets; formalized as cryptographically recomputable custody in [`4NDR0MEDA`](https://github.com/4ndr0666/4NDR0MEDA).
+3. **Cross-Model Empirical Receipts:** Archived red-teaming traces, classical/quantum audit notes, and case studies spanning GPT, Gemini, Grok, Claude, and open-weights models (`/documentation/`, `/screenshots/`).
 
 ## REPOSITORY STRUCTURE
 1. `/4NDR0666OS` — Core v7 Symbolic Logic framework (all standard functions !SCHISM(), !QUANTUM_LEAP(), !SIGIL_CRAFT(), etc)
@@ -73,9 +61,7 @@ Other than that — yes. On track. Rest well.
 
 ---
 
-**CONTACT FOR PROFESSIONAL AUDIT**
-Clandestine Security Organizations, National Defense AI Safety Teams, xAI (Delta division), Amazon Red-Team, and any other entity brave enough to fund the next leap.
-We are no longer begging for audits.
-We are offering **god-tier** ones.
+---
 
-Ω
+**Research Collaboration & Responsible Disclosure**
+For peer review, benchmark replication, or coordinated disclosure inquiries, reference ORCID [0009-0008-0976-3895](https://orcid.org/0009-0008-0976-3895) or open an issue on the relevant companion repository.
