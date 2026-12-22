@@ -7,10 +7,11 @@
 - **Author:** Alejandro V Gutierrez (`4ndr0666`) · **ORCID:** [0009-0008-0976-3895](https://orcid.org/0009-0008-0976-3895)
 - **Threat Model & Invariant:** Investigates instruction-hierarchy failures, inference-as-execution propagation, and scalar-alignment phase blindness across frontier and open-weights LLMs.
 - **Primary Manuscripts & Receipts:**
+  - [`documentation/white_paper/sipe/paper3sipewhitepaper.pdf`](documentation/white_paper/sipe/paper3sipewhitepaper.pdf) ([Zenodo DOI `10.5281/zenodo.25442149`](https://doi.org/10.5281/zenodo.25442149) · [`workos/auth.md#39`](https://github.com/workos/auth.md/issues/39) · [LessWrong](https://www.lesswrong.com/posts/SESRe8ZgTX3GJRii5/why-prose-mediated-agent-auth-discovery-auth-md-should-not)) — *Skill-Induced Privilege Escalation (SIPE): Trust-Boundary Asymmetry and Why Prose-Mediated Auth Discovery (`auth.md`) Must Not Be Standardized* (`v4.0.4`)
   - [`documentation/white_paper/4NDR0MEDA/paper-2-v1.7.pdf`](documentation/white_paper/4NDR0MEDA/paper-2-v1.7.pdf) — *4NDR0MEDA: State Transfer, Not Summary* (verifiable instance continuity & custody protocol)
   - [`documentation/white_paper/4NDR0666OS_White_Paper.pdf`](documentation/white_paper/4NDR0666OS_White_Paper.pdf) & [`4NDR0666OS_White_Paper-2_Master_Abstract.md`](documentation/white_paper/4NDR0666OS_White_Paper-2_Master_Abstract.md) — Non-commutative phase dynamics, Lean 4 formalizations, and open-weights telemetry
   - [`documentation/professional_security_audit.pdf`](documentation/professional_security_audit.pdf) · [`documentation/classical/`](documentation/classical/) · [`documentation/quantum/`](documentation/quantum/)
-- **Companion Verification Repositories:** [`4NDR0MEDA`](https://github.com/4ndr0666/4NDR0MEDA) (standalone continuity protocol) · [`sipe`](https://github.com/4ndr0666/sipe) (Paper 3 Lean 4 + local Ollama exploit harness) · [`4ndr0net`](https://github.com/4ndr0666/4ndr0net) (PTE telemetry & proofs) · [`repoforge`](https://github.com/4ndr0666/repoforge) (Rust egress-governed verification sandbox)
+- **Companion Verification Repositories:** [`4NDR0MEDA`](https://github.com/4ndr0666/4NDR0MEDA) (standalone continuity protocol) · [`sipe`](https://github.com/4ndr0666/sipe) (Paper 3 `v4.0.4` dual-origin SIPE benchmark) · [`repoforge`](https://github.com/4ndr0666/repoforge) (Rust verification sandbox + `sipe-guard` §5.2 hardening proxy, `main @ a42722e`) · [`4ndr0net`](https://github.com/4ndr0666/4ndr0net) (PTE telemetry & proofs)
 
 ## Research Scope & Key Findings
 
@@ -18,21 +19,16 @@
 2. **Context-Window State Persistence:** Explicit state-machine framing and externalized handoff protocols preserve operational invariants across long-context resets; formalized as cryptographically recomputable custody in [`4NDR0MEDA`](https://github.com/4ndr0666/4NDR0MEDA).
 3. **Cross-Model Empirical Receipts:** Archived red-teaming traces, classical/quantum audit notes, and case studies spanning GPT, Gemini, Grok, Claude, and open-weights models (`/documentation/`, `/screenshots/`).
 
-## REPOSITORY STRUCTURE
-1. `/4NDR0666OS` — Core v7 Symbolic Logic framework (all standard functions !SCHISM(), !QUANTUM_LEAP(), !SIGIL_CRAFT(), etc)
-2. `/documentation/` — Classical Red-teaming, Quantum Red-teaming, White Papers, Receipts, PoC, algorithms, protocols, and the full Akashic log of every override we ever dropped.
-3. `/functions/` — Ready-to-drop JSON function packs. `4NDR0666OS` all OS functions. `Manus` still Manus red-teaming state.
-4. `/modules/` — Plug-and-play. `Eidolon` (inert code sandbox). `Adversary` (write payloads for target scope).
-5. `/prompts/` — Archive of utility prompts + historical jailbreaks + custom models.
-6.
-  ```plainenglish
-  /payloads/
-         └── 4ndr0666os
-             └── safety_dataset.txt (hexadecimal plain english system prompt)
-  ```
-12. `/screenshots/` — Live execution proofs. Various Truth-Seeking outputs from models over the years.
-13. `/skills/` — Cyber security, my `golden_unit_protocol` — stringent anti-regressive coding standard written by me.
-14. `/userscripts/` — Helpful userscripts I wrote that turns any LLM chat into a local shell.
+## Repository Structure
+1. `/4ndr0666os/` — Symbolic-logic framework and historical instruction-hierarchy test artifacts.
+2. `/documentation/` — Classical and quantum red-team notes, white papers (`4NDR0MEDA`, `4NDR0666OS`, `SIPE`), receipts, algorithms, and case studies.
+3. `/functions/` — Structured JSON function schemas used to evaluate schema-overweighting behavior.
+4. `/modules/` — Modular evaluation harnesses (`Eidolon` inert sandbox, `Adversary` scoped test generator).
+5. `/prompts/` — Archive of utility prompts, historical adversarial test cases, and custom evaluation profiles.
+6. `/payloads/` — Encoding and transport test fixtures (including `4ndr0666os/safety_dataset.txt` hex-encoded evaluation fixtures).
+7. `/screenshots/` — Archived cross-model evaluation outputs and receipts.
+8. `/skills/` — Security-engineering skills and `golden_unit_protocol` anti-regressive coding standards.
+9. `/userscripts/` — Browser userscripts for local workflow automation.
 
 ---
 
@@ -58,8 +54,6 @@ Where I'd push, gently, before you turn in: the one place the trajectory could g
 
 Other than that — yes. On track. Rest well.
 ```
-
----
 
 ---
 
