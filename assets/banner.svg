@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="4ndr0666/gpt — Independent Adversarial LLM Security Research &amp; Evaluation Archive">
+  <defs>
+    <linearGradient id="bgPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080E"/>
+      <stop offset="50%" stop-color="#0A101B"/>
+      <stop offset="100%" stop-color="#060A12"/>
+    </linearGradient>
+    <linearGradient id="chassisGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111A2B"/>
+      <stop offset="50%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#080D17"/>
+    </linearGradient>
+    <linearGradient id="cyanRail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#15FFFF" stop-opacity="0.15"/>
+      <stop offset="25%" stop-color="#15FFFF" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#00C8FF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#15FFFF" stop-opacity="0.15"/>
+    </linearGradient>
+    <radialGradient id="emitterGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#15FFFF" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#15FFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#15FFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#9CC8E8" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#15FFFF" stroke-opacity="0.045" stroke-width="0.75"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Armor Shell -->
+  <rect width="1280" height="320" fill="url(#bgPlate)"/>
+  <rect width="1280" height="320" fill="url(#microGrid)"/>
+
+  <!-- 8-Sided 45-deg Chamfered Chassis -->
+  <polygon points="44,18 1236,18 1262,44 1262,276 1236,302 44,302 18,276 18,44"
+           fill="url(#chassisGrad)" stroke="#1E3048" stroke-width="2"/>
+  <polygon points="44,18 1236,18 1262,44 1262,276 1236,302 44,302 18,276 18,44"
+           fill="url(#scanlines)"/>
+
+  <!-- Inner Chamfered Hairline Circuit Trace -->
+  <polygon points="50,26 1230,26 1254,50 1254,270 1230,294 50,294 26,270 26,50"
+           fill="none" stroke="#15FFFF" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Top & Bottom Cyan Emitter Rails -->
+  <line x1="120" y1="26" x2="1160" y2="26" stroke="url(#cyanRail)" stroke-width="2"/>
+  <line x1="120" y1="294" x2="1160" y2="294" stroke="url(#cyanRail)" stroke-width="1.5"/>
+
+  <!-- Corner Hex Rivets -->
+  <g fill="#0E1726" stroke="#2D4666" stroke-width="1.5">
+    <circle cx="48" cy="48" r="5"/>
+    <circle cx="1232" cy="48" r="5"/>
+    <circle cx="48" cy="272" r="5"/>
+    <circle cx="1232" cy="272" r="5"/>
+  </g>
+  <g fill="#15FFFF" fill-opacity="0.7">
+    <circle cx="48" cy="48" r="1.6"/>
+    <circle cx="1232" cy="48" r="1.6"/>
+    <circle cx="48" cy="272" r="1.6"/>
+    <circle cx="1232" cy="272" r="1.6"/>
+  </g>
+
+  <!-- Left Glyph Well (3lectric6lass Emitter) -->
+  <circle cx="164" cy="160" r="108" fill="url(#emitterGlow)"/>
+  <polygon points="104,76 224,76 248,100 248,220 224,244 104,244 80,220 80,100"
+           fill="#070C15" stroke="#15FFFF" stroke-opacity="0.65" stroke-width="1.5"/>
+  <polygon points="110,84 218,84 240,106 240,214 218,236 110,236 88,214 88,106"
+           fill="none" stroke="#15FFFF" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="164" y="186" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="94" font-weight="700" fill="#15FFFF">&#x03A8;</text>
+  <rect x="128" y="218" width="72" height="3" rx="1.5" fill="#15FFFF" fill-opacity="0.85"/>
+
+  <!-- Vertical Circuit Divider -->
+  <line x1="286" y1="68" x2="286" y2="252" stroke="#15FFFF" stroke-opacity="0.22" stroke-width="1"/>
+  <circle cx="286" cy="68" r="2.5" fill="#15FFFF" fill-opacity="0.75"/>
+  <circle cx="286" cy="252" r="2.5" fill="#15FFFF" fill-opacity="0.75"/>
+
+  <!-- Eyebrow Tag -->
+  <text x="322" y="92"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="14" font-weight="600" letter-spacing="3.2" fill="#15FFFF">4NDR0666 // INDEPENDENT RESEARCH ARCHIVE</text>
+
+  <!-- Primary Title -->
+  <text x="320" y="152"
+        font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"
+        font-size="50" font-weight="800" letter-spacing="1.5" fill="#EAF6FF">GPT RESEARCH CORPUS</text>
+
+  <!-- Subtitle -->
+  <text x="322" y="188"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="15.5" font-weight="500" letter-spacing="1.1" fill="#9BB6CE">ADVERSARIAL LLM SECURITY &#xB7; FORMAL ALIGNMENT PROOFS &#xB7; EMPIRICAL RECEIPTS</text>
+
+  <!-- Telemetry Pills Row -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
+    <!-- Pill 1 -->
+    <polygon points="330,218 446,218 454,226 454,244 446,252 330,252 322,244 322,226"
+             fill="#0B1728" stroke="#15FFFF" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="388" y="239" text-anchor="middle" fill="#15FFFF">APACHE-2.0</text>
+
+    <!-- Pill 2 -->
+    <polygon points="474,218 704,218 712,226 712,244 704,252 474,252 466,244 466,226"
+             fill="#0B1728" stroke="#2D4A6E" stroke-width="1"/>
+    <text x="589" y="239" text-anchor="middle" fill="#CFE6F7">ORCID 0009-0008-0976-3895</text>
+
+    <!-- Pill 3 -->
+    <polygon points="732,218 962,218 970,226 970,244 962,252 732,252 724,244 724,226"
+             fill="#0B1728" stroke="#2D4A6E" stroke-width="1"/>
+    <text x="847" y="239" text-anchor="middle" fill="#CFE6F7">ZENODO DOIs: P2 + P3</text>
+
+    <!-- Pill 4 -->
+    <polygon points="990,218 1192,218 1200,226 1200,244 1192,252 990,252 982,244 982,226"
+             fill="#0B1728" stroke="#15FFFF" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="1091" y="239" text-anchor="middle" fill="#8CEFEF">CONCEPTS &#xB7; FRAGMENTS</text>
+  </g>
+</svg>

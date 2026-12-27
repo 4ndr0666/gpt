@@ -1,8 +1,0 @@
-name: "gpt CodeQL Config"
-
-paths-ignore:
-  - dist
-  - vendor
-  - kernel
-  - build
-  - target
