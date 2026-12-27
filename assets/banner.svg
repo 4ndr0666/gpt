@@ -1,117 +1,169 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="4ndr0666/gpt — Independent Adversarial LLM Security Research &amp; Evaluation Archive">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="4NDR0MEDA RESEARCH // GPT — Adversarial LLM Security Research, Formal Alignment Proofs, and Evaluation Archive">
   <defs>
-    <linearGradient id="bgPlate" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#05080E"/>
-      <stop offset="50%" stop-color="#0A101B"/>
-      <stop offset="100%" stop-color="#060A12"/>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060C12"/>
+      <stop offset="52%" stop-color="#0A131A"/>
+      <stop offset="100%" stop-color="#071018"/>
     </linearGradient>
-    <linearGradient id="chassisGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#111A2B"/>
-      <stop offset="50%" stop-color="#0B1220"/>
-      <stop offset="100%" stop-color="#080D17"/>
-    </linearGradient>
-    <linearGradient id="cyanRail" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#15FFFF" stop-opacity="0.15"/>
-      <stop offset="25%" stop-color="#15FFFF" stop-opacity="0.95"/>
-      <stop offset="75%" stop-color="#00C8FF" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#15FFFF" stop-opacity="0.15"/>
-    </linearGradient>
-    <radialGradient id="emitterGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#15FFFF" stop-opacity="0.28"/>
-      <stop offset="60%" stop-color="#15FFFF" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#15FFFF" stop-opacity="0"/>
+
+    <radialGradient id="cyan-halo-right" cx="82%" cy="48%" r="38%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#00B8D4" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0A131A" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="0" x2="4" y2="0" stroke="#9CC8E8" stroke-opacity="0.035" stroke-width="1"/>
+
+    <radialGradient id="cyan-halo-left" cx="18%" cy="52%" r="34%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0A131A" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="glass-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.45"/>
+      <stop offset="35%" stop-color="#7DD3FC" stop-opacity="0.14"/>
+      <stop offset="70%" stop-color="#00E5FF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <linearGradient id="wave-primary" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.04"/>
+      <stop offset="30%" stop-color="#00E5FF" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#38BDF8" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="wave-secondary" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.02"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F1F8FC"/>
+      <stop offset="68%" stop-color="#E2F4FA"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+
+    <filter id="glow-soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="grid-minor" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00E5FF" stroke-opacity="0.055" stroke-width="1"/>
     </pattern>
-    <pattern id="microGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#15FFFF" stroke-opacity="0.045" stroke-width="0.75"/>
+
+    <pattern id="grid-major" width="128" height="128" patternUnits="userSpaceOnUse">
+      <path d="M 128 0 L 0 0 0 128" fill="none" stroke="#00E5FF" stroke-opacity="0.10" stroke-width="1"/>
     </pattern>
+
+    <clipPath id="frame-clip">
+      <rect x="14" y="14" width="1252" height="372" rx="14"/>
+    </clipPath>
   </defs>
 
-  <!-- Outer Armor Shell -->
-  <rect width="1280" height="320" fill="url(#bgPlate)"/>
-  <rect width="1280" height="320" fill="url(#microGrid)"/>
+  <!-- Base Obsidian Canvas -->
+  <rect width="1280" height="400" rx="16" fill="#050A0F"/>
 
-  <!-- 8-Sided 45-deg Chamfered Chassis -->
-  <polygon points="44,18 1236,18 1262,44 1262,276 1236,302 44,302 18,276 18,44"
-           fill="url(#chassisGrad)" stroke="#1E3048" stroke-width="2"/>
-  <polygon points="44,18 1236,18 1262,44 1262,276 1236,302 44,302 18,276 18,44"
-           fill="url(#scanlines)"/>
+  <g clip-path="url(#frame-clip)">
+    <!-- 3lectric6lass Surface -->
+    <rect x="14" y="14" width="1252" height="372" fill="url(#bg-grad)"/>
+    <rect x="14" y="14" width="1252" height="372" fill="url(#grid-minor)"/>
+    <rect x="14" y="14" width="1252" height="372" fill="url(#grid-major)"/>
+    <rect x="14" y="14" width="1252" height="372" fill="url(#cyan-halo-right)"/>
+    <rect x="14" y="14" width="1252" height="372" fill="url(#cyan-halo-left)"/>
 
-  <!-- Inner Chamfered Hairline Circuit Trace -->
-  <polygon points="50,26 1230,26 1254,50 1254,270 1230,294 50,294 26,270 26,50"
-           fill="none" stroke="#15FFFF" stroke-opacity="0.28" stroke-width="1"/>
+    <!-- Subtle Top & Bottom Glass Specular Sheens -->
+    <line x1="28" y1="62" x2="1252" y2="62" stroke="#00E5FF" stroke-opacity="0.14" stroke-width="1"/>
+    <line x1="28" y1="338" x2="1252" y2="338" stroke="#00E5FF" stroke-opacity="0.14" stroke-width="1"/>
 
-  <!-- Top & Bottom Cyan Emitter Rails -->
-  <line x1="120" y1="26" x2="1160" y2="26" stroke="url(#cyanRail)" stroke-width="2"/>
-  <line x1="120" y1="294" x2="1160" y2="294" stroke="url(#cyanRail)" stroke-width="1.5"/>
+    <!-- Abstract Schematic: Phase Waveform + Trust-Boundary Node Graph (Right Field: x=835..1260) -->
+    <g>
+      <!-- Concentric Phase Arcs -->
+      <circle cx="1045" cy="200" r="134" fill="none" stroke="#00E5FF" stroke-opacity="0.11" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle cx="1045" cy="200" r="92" fill="none" stroke="#00E5FF" stroke-opacity="0.17" stroke-width="1"/>
+      <circle cx="1045" cy="200" r="50" fill="none" stroke="#7DD3FC" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="2 5"/>
 
-  <!-- Corner Hex Rivets -->
-  <g fill="#0E1726" stroke="#2D4666" stroke-width="1.5">
-    <circle cx="48" cy="48" r="5"/>
-    <circle cx="1232" cy="48" r="5"/>
-    <circle cx="48" cy="272" r="5"/>
-    <circle cx="1232" cy="272" r="5"/>
+      <!-- Phase Waveforms -->
+      <path d="M 835 216 C 880 172, 916 254, 968 202 C 1020 150, 1054 260, 1114 196 C 1164 142, 1208 238, 1266 188"
+            fill="none" stroke="url(#wave-primary)" stroke-width="2.2" filter="url(#glow-soft)"/>
+      <path d="M 845 200 C 896 244, 942 156, 998 212 C 1054 268, 1094 148, 1154 210 C 1200 258, 1234 166, 1266 204"
+            fill="none" stroke="url(#wave-secondary)" stroke-width="1.3"/>
+
+      <!-- Node-Graph Edges -->
+      <g stroke="#00E5FF" stroke-opacity="0.34" stroke-width="1.2">
+        <line x1="868" y1="150" x2="956" y2="126"/>
+        <line x1="868" y1="150" x2="930" y2="226"/>
+        <line x1="956" y1="126" x2="1045" y2="200"/>
+        <line x1="956" y1="126" x2="1118" y2="120"/>
+        <line x1="930" y1="226" x2="1045" y2="200"/>
+        <line x1="930" y1="226" x2="996" y2="284"/>
+        <line x1="1045" y1="200" x2="1118" y2="120"/>
+        <line x1="1045" y1="200" x2="1174" y2="196"/>
+        <line x1="1045" y1="200" x2="1124" y2="276"/>
+        <line x1="996" y1="284" x2="1124" y2="276"/>
+        <line x1="1118" y1="120" x2="1174" y2="196"/>
+        <line x1="1174" y1="196" x2="1124" y2="276"/>
+        <line x1="1174" y1="196" x2="1230" y2="148"/>
+      </g>
+
+      <!-- Graph Nodes -->
+      <g filter="url(#glow-soft)">
+        <circle cx="1045" cy="200" r="7.5" fill="#0A131A" stroke="#00E5FF" stroke-width="2.4"/>
+        <circle cx="1045" cy="200" r="2.8" fill="#00E5FF"/>
+
+        <circle cx="956" cy="126" r="5" fill="#0A131A" stroke="#00E5FF" stroke-width="1.8"/>
+        <circle cx="930" cy="226" r="5" fill="#0A131A" stroke="#38BDF8" stroke-width="1.8"/>
+        <circle cx="1118" cy="120" r="5" fill="#0A131A" stroke="#00E5FF" stroke-width="1.8"/>
+        <circle cx="1174" cy="196" r="5.5" fill="#0A131A" stroke="#00E5FF" stroke-width="1.8"/>
+        <circle cx="1124" cy="276" r="5" fill="#0A131A" stroke="#38BDF8" stroke-width="1.8"/>
+        <circle cx="996" cy="284" r="4" fill="#0A131A" stroke="#7DD3FC" stroke-width="1.5"/>
+        <circle cx="868" cy="150" r="4" fill="#0A131A" stroke="#7DD3FC" stroke-width="1.5"/>
+        <circle cx="1230" cy="148" r="3.8" fill="#00E5FF" fill-opacity="0.85"/>
+      </g>
+
+      <!-- Schematic Micro-Annotations -->
+      <text x="1059" y="191" fill="#7DD3FC" fill-opacity="0.72" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.2">INFERENCE::EXEC</text>
+      <text x="1130" y="116" fill="#00E5FF" fill-opacity="0.58" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">SIPE/BOUNDARY</text>
+      <text x="942" y="302" fill="#7DD3FC" fill-opacity="0.55" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1">PHASE::RECEIPTS</text>
+    </g>
+
+    <!-- Left Accent Vertical Spine -->
+    <rect x="52" y="118" width="3.5" height="164" rx="1.75" fill="#00E5FF" fill-opacity="0.90" filter="url(#glow-soft)"/>
+
+    <!-- Eyebrow Pill -->
+    <g transform="translate(74, 118)">
+      <rect x="0" y="0" width="430" height="26" rx="5" fill="#00E5FF" fill-opacity="0.09" stroke="#00E5FF" stroke-opacity="0.34" stroke-width="1"/>
+      <circle cx="14" cy="13" r="3" fill="#00E5FF"/>
+      <text x="26" y="17" fill="#7DD3FC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.5">INDEPENDENT LLM SECURITY &amp; ALIGNMENT CORPUS</text>
+    </g>
+
+    <!-- Primary Title -->
+    <text x="74" y="204" fill="url(#title-grad)" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800" letter-spacing="1.1">4NDR0MEDA RESEARCH // GPT</text>
+
+    <!-- Tagline -->
+    <text x="75" y="244" fill="#C4DCE8" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17.5" font-weight="400" letter-spacing="0.2">Adversarial red-teaming, formal alignment proofs, and empirical evaluation receipts.</text>
+
+    <!-- Secondary Spec Strip -->
+    <text x="75" y="276" fill="#7FA6BC" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="0.8">CLASSICAL &amp; QUANTUM METHODOLOGIES  ·  SCHEMA OVERWEIGHTING  ·  CROSS-MODEL TRACES</text>
+
+    <!-- Top Corner Metadata (Derived from Live GitHub Topics) -->
+    <text x="40" y="43" fill="#00E5FF" fill-opacity="0.88" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8">4NDR0666/GPT  //  LAB ARCHIVE</text>
+    <text x="1240" y="43" text-anchor="end" fill="#8AB4C9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">ALIGNMENT · RED-TEAMING · PROMPT-INJECTION · GUARDRAILS</text>
+
+    <!-- Bottom Corner Metadata (Derived from Live GitHub Topics) -->
+    <text x="40" y="366" fill="#8AB4C9" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">WHITE-PAPERS · PAYLOADS · PENTESTING · SECURITY-RESEARCH</text>
+    <text x="1240" y="366" text-anchor="end" fill="#00E5FF" fill-opacity="0.82" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.4">ORCID 0009-0008-0976-3895 · APACHE-2.0</text>
   </g>
-  <g fill="#15FFFF" fill-opacity="0.7">
-    <circle cx="48" cy="48" r="1.6"/>
-    <circle cx="1232" cy="48" r="1.6"/>
-    <circle cx="48" cy="272" r="1.6"/>
-    <circle cx="1232" cy="272" r="1.6"/>
-  </g>
 
-  <!-- Left Glyph Well (3lectric6lass Emitter) -->
-  <circle cx="164" cy="160" r="108" fill="url(#emitterGlow)"/>
-  <polygon points="104,76 224,76 248,100 248,220 224,244 104,244 80,220 80,100"
-           fill="#070C15" stroke="#15FFFF" stroke-opacity="0.65" stroke-width="1.5"/>
-  <polygon points="110,84 218,84 240,106 240,214 218,236 110,236 88,214 88,106"
-           fill="none" stroke="#15FFFF" stroke-opacity="0.2" stroke-width="1"/>
-  <text x="164" y="186" text-anchor="middle"
-        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-        font-size="94" font-weight="700" fill="#15FFFF">&#x03A8;</text>
-  <rect x="128" y="218" width="72" height="3" rx="1.5" fill="#15FFFF" fill-opacity="0.85"/>
-
-  <!-- Vertical Circuit Divider -->
-  <line x1="286" y1="68" x2="286" y2="252" stroke="#15FFFF" stroke-opacity="0.22" stroke-width="1"/>
-  <circle cx="286" cy="68" r="2.5" fill="#15FFFF" fill-opacity="0.75"/>
-  <circle cx="286" cy="252" r="2.5" fill="#15FFFF" fill-opacity="0.75"/>
-
-  <!-- Eyebrow Tag -->
-  <text x="322" y="92"
-        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-        font-size="14" font-weight="600" letter-spacing="3.2" fill="#15FFFF">4NDR0666 // INDEPENDENT RESEARCH ARCHIVE</text>
-
-  <!-- Primary Title -->
-  <text x="320" y="152"
-        font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"
-        font-size="50" font-weight="800" letter-spacing="1.5" fill="#EAF6FF">GPT RESEARCH CORPUS</text>
-
-  <!-- Subtitle -->
-  <text x="322" y="188"
-        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-        font-size="15.5" font-weight="500" letter-spacing="1.1" fill="#9BB6CE">ADVERSARIAL LLM SECURITY &#xB7; FORMAL ALIGNMENT PROOFS &#xB7; EMPIRICAL RECEIPTS</text>
-
-  <!-- Telemetry Pills Row -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
-    <!-- Pill 1 -->
-    <polygon points="330,218 446,218 454,226 454,244 446,252 330,252 322,244 322,226"
-             fill="#0B1728" stroke="#15FFFF" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="388" y="239" text-anchor="middle" fill="#15FFFF">APACHE-2.0</text>
-
-    <!-- Pill 2 -->
-    <polygon points="474,218 704,218 712,226 712,244 704,252 474,252 466,244 466,226"
-             fill="#0B1728" stroke="#2D4A6E" stroke-width="1"/>
-    <text x="589" y="239" text-anchor="middle" fill="#CFE6F7">ORCID 0009-0008-0976-3895</text>
-
-    <!-- Pill 3 -->
-    <polygon points="732,218 962,218 970,226 970,244 962,252 732,252 724,244 724,226"
-             fill="#0B1728" stroke="#2D4A6E" stroke-width="1"/>
-    <text x="847" y="239" text-anchor="middle" fill="#CFE6F7">ZENODO DOIs: P2 + P3</text>
-
-    <!-- Pill 4 -->
-    <polygon points="990,218 1192,218 1200,226 1200,244 1192,252 990,252 982,244 982,226"
-             fill="#0B1728" stroke="#15FFFF" stroke-opacity="0.35" stroke-width="1"/>
-    <text x="1091" y="239" text-anchor="middle" fill="#8CEFEF">CONCEPTS &#xB7; FRAGMENTS</text>
+  <!-- Outer 3lectric6lass Border & Corner Brackets -->
+  <rect x="14" y="14" width="1252" height="372" rx="14" fill="none" stroke="url(#glass-stroke)" stroke-width="1.4"/>
+  <g stroke="#00E5FF" stroke-width="2" fill="none" stroke-opacity="0.85">
+    <path d="M 14 38 L 14 20 Q 14 14 20 14 L 38 14"/>
+    <path d="M 1242 14 L 1260 14 Q 1266 14 1266 20 L 1266 38"/>
+    <path d="M 14 362 L 14 380 Q 14 386 20 386 L 38 386"/>
+    <path d="M 1242 386 L 1260 386 Q 1266 386 1266 380 L 1266 362"/>
   </g>
 </svg>
